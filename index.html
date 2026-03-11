@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sugar & Sage Bakery + Coffee — High-End Patisserie & Coffee Bar | University Park, Dallas</title>
+<meta name="description" content="Sugar & Sage Bakery + Coffee is a family-owned, high-end patisserie and coffee bar in University Park, Dallas. World-class pastries, Noble Coyote coffee, beautiful patio, and private events.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700&family=DM+Sans:wght@300;400;500;600;700&family=Outfit:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --teal:#1a5c51;
+  --teal-dark:#0f3d35;
+  --teal-light:#2a7a6d;
+  --blush:#f0ddd4;
+  --blush-light:#f7ece7;
+  --blush-pale:#faf5f2;
+  --gold:#c5a47e;
+  --gold-light:#d4b896;
+  --cream:#fdfaf7;
+  --charcoal:#2a2a2a;
+  --text:#3d3d3d;
+  --text-light:#6b6b6b;
+  --white:#ffffff;
+}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;color:var(--text);background:var(--cream);line-height:1.7;overflow-x:hidden}
+h1,h2,h3,h4{font-family:'Cormorant Garamond',serif}
+img{max-width:100%;height:auto;display:block}
+a{text-decoration:none;color:inherit;transition:all .3s ease}
+
+/* Top Bar */
+.top-bar{background:var(--teal-dark);color:var(--white);padding:10px 0;font-size:.82rem;letter-spacing:.04em}
+.top-bar .container{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+.top-bar a{color:var(--gold-light)}
+.top-bar a:hover{color:var(--white)}
+.top-bar-left{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.top-bar-right{display:flex;align-items:center;gap:16px}
+.top-bar-badge{background:var(--gold);color:var(--teal-dark);padding:3px 12px;border-radius:20px;font-weight:600;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+
+/* Container */
+.container{max-width:1200px;margin:0 auto;padding:0 24px}
+
+/* Nav */
+.nav{background:rgba(253,250,247,.92);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);position:sticky;top:0;z-index:100;border-bottom:1px solid rgba(26,92,81,.08);transition:all .3s ease}
+.nav .container{display:flex;justify-content:space-between;align-items:center;padding:14px 24px}
+.nav-logo{display:flex;align-items:center;gap:12px}
+.nav-logo-icon{width:44px;height:44px;background:var(--teal);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--white);font-family:'Cormorant Garamond',serif;font-weight:700;font-size:1.1rem;letter-spacing:.02em}
+.nav-logo-text{font-family:'Cormorant Garamond',serif;font-size:1.25rem;font-weight:600;color:var(--teal-dark);letter-spacing:.02em}
+.nav-logo-sub{font-family:'Outfit',sans-serif;font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:500;display:block;margin-top:-2px}
+.nav-links{display:flex;gap:28px;align-items:center}
+.nav-links a{font-family:'Outfit',sans-serif;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--text);font-weight:500;position:relative;padding:4px 0}
+.nav-links a::after{content:'';position:absolute;bottom:0;left:0;width:0;height:2px;background:var(--teal);transition:width .3s ease}
+.nav-links a:hover::after{width:100%}
+.nav-links a:hover{color:var(--teal)}
+.nav-cta{background:var(--teal);color:var(--white) !important;padding:10px 24px !important;border-radius:30px;font-size:.75rem !important;letter-spacing:.08em !important}
+.nav-cta::after{display:none !important}
+.nav-cta:hover{background:var(--teal-dark);transform:translateY(-1px)}
+.mobile-toggle{display:none;background:none;border:none;cursor:pointer;padding:8px}
+.mobile-toggle span{display:block;width:22px;height:2px;background:var(--teal-dark);margin:5px 0;transition:all .3s ease}
+
+/* Hero */
+.hero{position:relative;min-height:90vh;display:flex;align-items:center;background:var(--blush-pale);overflow:hidden}
+.hero::before{content:'';position:absolute;top:0;right:0;width:55%;height:100%;background:url('https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1200&auto=format') center/cover no-repeat;z-index:1}
+.hero::after{content:'';position:absolute;top:0;right:0;width:55%;height:100%;background:linear-gradient(90deg,var(--blush-pale) 0%,rgba(240,221,212,.3) 30%,transparent 60%);z-index:2}
+.hero .container{position:relative;z-index:3;display:grid;grid-template-columns:1fr 1fr;align-items:center;min-height:90vh}
+.hero-content{padding:60px 0}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:var(--teal);color:var(--white);padding:8px 20px;border-radius:30px;font-family:'Outfit',sans-serif;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;font-weight:500;margin-bottom:28px}
+.hero h1{font-size:4.2rem;font-weight:300;line-height:1.08;color:var(--teal-dark);margin-bottom:16px;letter-spacing:-.02em}
+.hero h1 em{font-style:italic;font-weight:500;color:var(--teal)}
+.hero-sub{font-family:'Outfit',sans-serif;font-size:1.05rem;color:var(--text-light);line-height:1.7;margin-bottom:36px;max-width:460px;font-weight:300}
+.hero-buttons{display:flex;gap:16px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 32px;border-radius:30px;font-family:'Outfit',sans-serif;font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;font-weight:500;transition:all .3s ease;cursor:pointer;border:none}
+.btn-primary{background:var(--teal);color:var(--white)}
+.btn-primary:hover{background:var(--teal-dark);transform:translateY(-2px);box-shadow:0 8px 24px rgba(26,92,81,.25)}
+.btn-outline{background:transparent;color:var(--teal);border:1.5px solid var(--teal)}
+.btn-outline:hover{background:var(--teal);color:var(--white);transform:translateY(-2px)}
+.hero-float{position:absolute;right:8%;bottom:15%;z-index:4;background:var(--white);padding:16px 24px;border-radius:16px;box-shadow:0 12px 40px rgba(0,0,0,.1);display:flex;align-items:center;gap:12px}
+.hero-float-stars{color:var(--gold);font-size:1.1rem}
+.hero-float-text{font-size:.85rem;font-weight:500;color:var(--teal-dark)}
+.hero-float-sub{font-size:.72rem;color:var(--text-light);font-weight:400}
+
+/* Stats */
+.stats{background:var(--teal);padding:0}
+.stats .container{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.stat{text-align:center;padding:36px 20px;border-right:1px solid rgba(255,255,255,.12)}
+.stat:last-child{border-right:none}
+.stat-number{font-family:'Cormorant Garamond',serif;font-size:2.4rem;font-weight:300;color:var(--white);letter-spacing:-.02em}
+.stat-label{font-family:'Outfit',sans-serif;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-light);margin-top:4px;font-weight:400}
+
+/* About */
+.about{padding:100px 0;background:var(--cream)}
+.about .container{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.about-image{position:relative}
+.about-image img{border-radius:20px;width:100%;height:500px;object-fit:cover}
+.about-image-badge{position:absolute;bottom:-20px;right:-20px;background:var(--gold);color:var(--white);padding:20px 28px;border-radius:16px;text-align:center}
+.about-image-badge .badge-num{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:700;line-height:1}
+.about-image-badge .badge-text{font-family:'Outfit',sans-serif;font-size:.65rem;letter-spacing:.1em;text-transform:uppercase;font-weight:500}
+.section-tag{font-family:'Outfit',sans-serif;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:12px;display:block}
+.section-title{font-size:2.8rem;font-weight:300;color:var(--teal-dark);line-height:1.15;margin-bottom:24px}
+.section-title em{font-style:italic;font-weight:500;color:var(--teal)}
+.about-text{font-size:.95rem;color:var(--text-light);line-height:1.8;margin-bottom:20px}
+.about-pillars{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:32px}
+.pillar{display:flex;align-items:flex-start;gap:12px}
+.pillar-icon{width:40px;height:40px;background:var(--blush);border-radius:10px;display:flex;align-items:center;justify-content:center;flex-shrink:0;color:var(--teal);font-size:1.1rem}
+.pillar-text h4{font-family:'Outfit',sans-serif;font-size:.82rem;font-weight:600;color:var(--teal-dark);letter-spacing:.02em;margin-bottom:2px}
+.pillar-text p{font-size:.78rem;color:var(--text-light);line-height:1.5}
+
+/* Menu */
+.menu{padding:100px 0;background:var(--blush-pale)}
+.menu-header{text-align:center;margin-bottom:60px}
+.menu-tabs{display:flex;justify-content:center;gap:8px;margin-bottom:48px;flex-wrap:wrap}
+.menu-tab{padding:10px 24px;border-radius:30px;font-family:'Outfit',sans-serif;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;font-weight:500;cursor:pointer;border:1.5px solid var(--teal);color:var(--teal);background:transparent;transition:all .3s ease}
+.menu-tab.active,.menu-tab:hover{background:var(--teal);color:var(--white)}
+.menu-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;max-width:900px;margin:0 auto}
+.menu-item{background:var(--white);padding:28px 32px;border-radius:16px;border:1px solid rgba(26,92,81,.06);transition:all .3s ease}
+.menu-item:hover{transform:translateY(-3px);box-shadow:0 12px 32px rgba(26,92,81,.08)}
+.menu-item h4{font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-weight:600;color:var(--teal-dark);margin-bottom:6px}
+.menu-item p{font-size:.82rem;color:var(--text-light);line-height:1.6}
+.menu-item .tag{display:inline-block;background:var(--blush);color:var(--teal);padding:3px 10px;border-radius:12px;font-size:.68rem;font-weight:500;letter-spacing:.04em;margin-top:8px;font-family:'Outfit',sans-serif}
+.menu-panel{display:none}
+.menu-panel.active{display:grid}
+
+/* Coffee */
+.coffee{padding:100px 0;background:var(--teal-dark);color:var(--white);position:relative;overflow:hidden}
+.coffee::before{content:'';position:absolute;top:-50%;right:-20%;width:600px;height:600px;background:radial-gradient(circle,rgba(197,164,126,.12) 0%,transparent 70%);border-radius:50%}
+.coffee .container{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;position:relative;z-index:2}
+.coffee-content .section-tag{color:var(--gold-light)}
+.coffee-content .section-title{color:var(--white)}
+.coffee-content .section-title em{color:var(--gold-light)}
+.coffee-text{color:rgba(255,255,255,.75);font-size:.95rem;line-height:1.8;margin-bottom:20px}
+.coffee-features{display:flex;flex-direction:column;gap:16px;margin-top:32px}
+.coffee-feature{display:flex;align-items:center;gap:14px;padding:16px 20px;background:rgba(255,255,255,.06);border-radius:12px;border:1px solid rgba(255,255,255,.08)}
+.coffee-feature-icon{width:44px;height:44px;background:var(--gold);border-radius:10px;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:1.2rem}
+.coffee-feature h4{font-family:'Outfit',sans-serif;font-size:.85rem;font-weight:500;color:var(--white);letter-spacing:.02em}
+.coffee-feature p{font-size:.78rem;color:rgba(255,255,255,.6);line-height:1.5}
+.coffee-image{position:relative}
+.coffee-image img{border-radius:20px;width:100%;height:480px;object-fit:cover}
+
+/* Specialties */
+.specialties{padding:100px 0;background:var(--cream)}
+.specialties-header{text-align:center;margin-bottom:60px}
+.specialties-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.specialty-card{background:var(--white);border-radius:20px;overflow:hidden;border:1px solid rgba(26,92,81,.06);transition:all .3s ease}
+.specialty-card:hover{transform:translateY(-6px);box-shadow:0 16px 48px rgba(26,92,81,.1)}
+.specialty-card img{width:100%;height:240px;object-fit:cover}
+.specialty-card-body{padding:28px}
+.specialty-card-body h3{font-size:1.3rem;font-weight:600;color:var(--teal-dark);margin-bottom:8px}
+.specialty-card-body p{font-size:.85rem;color:var(--text-light);line-height:1.7}
+.specialty-card-tag{display:inline-block;background:var(--blush);color:var(--teal);padding:4px 12px;border-radius:12px;font-family:'Outfit',sans-serif;font-size:.68rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase;margin-top:12px}
+
+/* Private Events */
+.events{padding:100px 0;background:var(--blush-light)}
+.events .container{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.events-image img{border-radius:20px;width:100%;height:460px;object-fit:cover}
+.events-features{display:flex;flex-direction:column;gap:16px;margin-top:32px}
+.events-feature{display:flex;align-items:flex-start;gap:14px;padding:18px 22px;background:var(--white);border-radius:14px;border-left:3px solid var(--teal)}
+.events-feature h4{font-family:'Outfit',sans-serif;font-size:.85rem;font-weight:600;color:var(--teal-dark);margin-bottom:3px}
+.events-feature p{font-size:.8rem;color:var(--text-light);line-height:1.6}
+
+/* Reviews */
+.reviews{padding:100px 0;background:var(--cream)}
+.reviews-header{text-align:center;margin-bottom:60px}
+.reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.review-card{background:var(--white);padding:36px;border-radius:20px;border:1px solid rgba(26,92,81,.06);transition:all .3s ease}
+.review-card:hover{transform:translateY(-4px);box-shadow:0 12px 36px rgba(26,92,81,.08)}
+.review-stars{color:var(--gold);font-size:1rem;margin-bottom:16px;letter-spacing:2px}
+.review-text{font-size:.9rem;color:var(--text-light);line-height:1.7;margin-bottom:20px;font-style:italic}
+.review-source{display:flex;align-items:center;gap:10px}
+.review-avatar{width:40px;height:40px;background:var(--blush);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-weight:700;color:var(--teal);font-size:1rem}
+.review-info h4{font-family:'Outfit',sans-serif;font-size:.82rem;font-weight:600;color:var(--teal-dark)}
+.review-info p{font-size:.72rem;color:var(--text-light)}
+
+/* Location */
+.location{padding:100px 0;background:var(--blush-pale)}
+.location .container{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.location-info h3{font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:600;color:var(--teal-dark);margin-bottom:20px}
+.hours-table{width:100%;border-collapse:collapse;margin-bottom:28px}
+.hours-table td{padding:10px 0;font-size:.88rem;border-bottom:1px solid rgba(26,92,81,.08)}
+.hours-table td:last-child{text-align:right;font-weight:500;color:var(--teal-dark)}
+.hours-table tr.today td{color:var(--teal);font-weight:600}
+.location-contact{display:flex;flex-direction:column;gap:12px;margin-top:8px}
+.location-contact-item{display:flex;align-items:center;gap:10px;font-size:.88rem;color:var(--text)}
+.location-contact-item span{color:var(--teal);font-size:1.1rem}
+.location-map{border-radius:20px;overflow:hidden;height:400px;border:1px solid rgba(26,92,81,.08)}
+.location-map iframe{width:100%;height:100%;border:none}
+
+/* CTA */
+.cta{padding:100px 0;background:linear-gradient(135deg,var(--teal) 0%,var(--teal-dark) 60%,#0a2e28 100%);text-align:center;color:var(--white);position:relative;overflow:hidden}
+.cta::before{content:'';position:absolute;top:-50%;left:-20%;width:500px;height:500px;background:radial-gradient(circle,rgba(197,164,126,.1) 0%,transparent 70%);border-radius:50%}
+.cta .section-tag{color:var(--gold-light)}
+.cta .section-title{color:var(--white);margin-bottom:16px}
+.cta .section-title em{color:var(--gold-light)}
+.cta-sub{font-size:1.05rem;color:rgba(255,255,255,.7);max-width:520px;margin:0 auto 36px;line-height:1.7;font-weight:300}
+.cta .btn-primary{background:var(--gold);color:var(--teal-dark);font-weight:600}
+.cta .btn-primary:hover{background:var(--gold-light);box-shadow:0 8px 24px rgba(197,164,126,.3)}
+.cta .btn-outline{border-color:rgba(255,255,255,.3);color:var(--white)}
+.cta .btn-outline:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.5)}
+
+/* Footer */
+.footer{background:var(--charcoal);color:rgba(255,255,255,.7);padding:60px 0 30px}
+.footer .container{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px}
+.footer-brand .nav-logo-icon{background:var(--teal)}
+.footer-brand p{font-size:.85rem;line-height:1.7;margin-top:16px;max-width:280px}
+.footer h4{font-family:'Outfit',sans-serif;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--white);font-weight:600;margin-bottom:20px}
+.footer ul{list-style:none}
+.footer ul li{margin-bottom:10px}
+.footer ul li a{font-size:.85rem;color:rgba(255,255,255,.6);transition:color .3s ease}
+.footer ul li a:hover{color:var(--gold-light)}
+.footer-social{display:flex;gap:12px;margin-top:16px}
+.footer-social a{width:38px;height:38px;background:rgba(255,255,255,.08);border-radius:50%;display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.6);font-size:.85rem;transition:all .3s ease}
+.footer-social a:hover{background:var(--teal);color:var(--white)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.08);margin-top:40px;padding-top:24px;display:flex;justify-content:space-between;align-items:center;font-size:.78rem;color:rgba(255,255,255,.4)}
+
+/* Animations */
+.fade-in{opacity:0;transform:translateY(30px);transition:opacity .7s ease,transform .7s ease}
+.fade-in.visible{opacity:1;transform:translateY(0)}
+.fade-in-delay-1{transition-delay:.15s}
+.fade-in-delay-2{transition-delay:.3s}
+.fade-in-delay-3{transition-delay:.45s}
+
+/* Responsive */
+@media(max-width:968px){
+  .nav-links{display:none}
+  .mobile-toggle{display:block}
+  .hero{min-height:auto;padding:60px 0}
+  .hero::before,.hero::after{display:none}
+  .hero .container{grid-template-columns:1fr}
+  .hero h1{font-size:2.8rem}
+  .hero-float{display:none}
+  .stats .container{grid-template-columns:repeat(2,1fr)}
+  .about .container,.coffee .container,.events .container,.location .container{grid-template-columns:1fr;gap:40px}
+  .about-image img,.coffee-image img,.events-image img{height:300px}
+  .menu-grid{grid-template-columns:1fr}
+  .specialties-grid{grid-template-columns:1fr}
+  .reviews-grid{grid-template-columns:1fr}
+  .footer .container{grid-template-columns:1fr 1fr}
+  .section-title{font-size:2.2rem}
+}
+@media(max-width:480px){
+  .hero h1{font-size:2.2rem}
+  .stats .container{grid-template-columns:1fr 1fr}
+  .stat{padding:24px 16px}
+  .hero-buttons{flex-direction:column}
+  .menu-tabs{gap:6px}
+  .menu-tab{padding:8px 16px;font-size:.72rem}
+  .footer .container{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- Top Bar -->
+<div class="top-bar">
+  <div class="container">
+    <div class="top-bar-left">
+      <span>📍 4314 Lovers Lane, Dallas, TX 75225</span>
+      <span>📞 <a href="tel:4697596697">469-759-6697</a></span>
+      <span>✉️ <a href="mailto:info@sugarandsagebakery.com">info@sugarandsagebakery.com</a></span>
+    </div>
+    <div class="top-bar-right">
+      <span class="top-bar-badge">Family Owned</span>
+      <span>Open Daily 7 AM – 4 PM</span>
+    </div>
+  </div>
+</div>
+
+<!-- Nav -->
+<nav class="nav">
+  <div class="container">
+    <a href="#" class="nav-logo">
+      <div class="nav-logo-icon">S&S</div>
+      <div>
+        <span class="nav-logo-text">Sugar & Sage</span>
+        <span class="nav-logo-sub">Bakery + Coffee</span>
+      </div>
+    </a>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#menu">Pastries</a>
+      <a href="#coffee">Coffee</a>
+      <a href="#specialties">Specialties</a>
+      <a href="#events">Events</a>
+      <a href="#location">Visit</a>
+      <a href="#cta" class="nav-cta">Order Now</a>
+    </div>
+    <button class="mobile-toggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-badge">✨ University Park Patisserie</div>
+      <h1 class="fade-in">Kinda Sweet,<br><em>Kinda Salty</em></h1>
+      <p class="hero-sub fade-in fade-in-delay-1">A high-end patisserie and coffee bar by mother-daughter duo Alison & Ashley Sage Weinstein. World-class pastries baked fresh daily, paired with Noble Coyote coffee.</p>
+      <div class="hero-buttons fade-in fade-in-delay-2">
+        <a href="#menu" class="btn btn-primary">View Pastries</a>
+        <a href="#coffee" class="btn btn-outline">Our Coffee</a>
+      </div>
+    </div>
+  </div>
+  <div class="hero-float fade-in fade-in-delay-3">
+    <div>
+      <div class="hero-float-stars">★★★★★</div>
+      <div class="hero-float-text">4.6 / 5 on Google</div>
+      <div class="hero-float-sub">408 Reviews</div>
+    </div>
+  </div>
+</section>
+
+<!-- Stats -->
+<section class="stats">
+  <div class="container">
+    <div class="stat fade-in">
+      <div class="stat-number">13.2K</div>
+      <div class="stat-label">Instagram Followers</div>
+    </div>
+    <div class="stat fade-in fade-in-delay-1">
+      <div class="stat-number">408+</div>
+      <div class="stat-label">Google Reviews</div>
+    </div>
+    <div class="stat fade-in fade-in-delay-2">
+      <div class="stat-number">4.6★</div>
+      <div class="stat-label">Google Rating</div>
+    </div>
+    <div class="stat fade-in fade-in-delay-3">
+      <div class="stat-number">Daily</div>
+      <div class="stat-label">Fresh Baked On Site</div>
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section class="about" id="about">
+  <div class="container">
+    <div class="about-image fade-in">
+      <img src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?w=800&auto=format" alt="Bakery interior with fresh pastries">
+      <div class="about-image-badge">
+        <div class="badge-num">7 AM</div>
+        <div class="badge-text">Fresh Daily</div>
+      </div>
+    </div>
+    <div class="fade-in fade-in-delay-1">
+      <span class="section-tag">Our Story</span>
+      <h2 class="section-title">A Mother-Daughter<br><em>Passion Project</em></h2>
+      <p class="about-text">Sugar & Sage Bakery is a local, high-end patisserie and coffee bar in University Park. The concept is a passion project for mother-daughter duo Alison and Ashley Sage Weinstein — inspired by Ashley, who loved baking in her family kitchen from a young age.</p>
+      <p class="about-text">From our onsite kitchen, led by Executive Pastry Chef Jill Bates, we offer beautiful, fresh, and approachable viennoiserie all the way through rich cookies, cupcakes, brownies, and doughnuts. Savory items also punctuate our menu.</p>
+      <div class="about-pillars">
+        <div class="pillar">
+          <div class="pillar-icon">🥐</div>
+          <div class="pillar-text">
+            <h4>World-Class Pastries</h4>
+            <p>Multiple daily bakes, always fresh</p>
+          </div>
+        </div>
+        <div class="pillar">
+          <div class="pillar-icon">☕</div>
+          <div class="pillar-text">
+            <h4>Noble Coyote Coffee</h4>
+            <p>Award-winning Dallas micro-roaster</p>
+          </div>
+        </div>
+        <div class="pillar">
+          <div class="pillar-icon">🌿</div>
+          <div class="pillar-text">
+            <h4>Beautiful Patio</h4>
+            <p>Outdoor oasis for ~40 guests</p>
+          </div>
+        </div>
+        <div class="pillar">
+          <div class="pillar-icon">👩‍👧</div>
+          <div class="pillar-text">
+            <h4>Family Owned</h4>
+            <p>Mother-daughter founded, community-driven</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Menu -->
+<section class="menu" id="menu">
+  <div class="container">
+    <div class="menu-header fade-in">
+      <span class="section-tag">Our Menu</span>
+      <h2 class="section-title">World-Class <em>Pastries</em></h2>
+      <p style="color:var(--text-light);max-width:560px;margin:12px auto 0;font-size:.95rem">All pastries baked on site with multiple daily bakes — beautiful, fresh, and approachable creations led by Executive Pastry Chef Jill Bates.</p>
+    </div>
+    <div class="menu-tabs fade-in">
+      <button class="menu-tab active" data-tab="classics">S&S Classics</button>
+      <button class="menu-tab" data-tab="cookies">Cookies</button>
+      <button class="menu-tab" data-tab="savory">Savory & Breads</button>
+      <button class="menu-tab" data-tab="drinks">Spring Drinks</button>
+    </div>
+
+    <!-- Classics -->
+    <div class="menu-panel menu-grid active" id="tab-classics">
+      <div class="menu-item fade-in">
+        <h4>Kouign Amann</h4>
+        <p>A rich and crisp laminated pastry with layers of butter and caramelized sugar.</p>
+        <span class="tag">Signature</span>
+      </div>
+      <div class="menu-item fade-in fade-in-delay-1">
+        <h4>Classic Butter Croissant</h4>
+        <p>Crafted with French butter — light, honeycombed center and a crisp, flaky exterior.</p>
+        <span class="tag">Classic</span>
+      </div>
+      <div class="menu-item fade-in fade-in-delay-2">
+        <h4>Brioche Feuilletée</h4>
+        <p>Flaky pastry dough wrapped around seasonal flavors — salted caramel, mocha, cherry sweet cream, everything bagel with cream cheese.</p>
+        <span class="tag">Seasonal</span>
+      </div>
+      <div class="menu-item fade-in fade-in-delay-3">
+        <h4>Pain au Chocolat</h4>
+        <p>A classic French pastry featuring layers of buttery, flaky dough encasing rich, dark chocolate.</p>
+        <span class="tag">French Classic</span>
+      </div>
+      <div class="menu-item fade-in">
+        <h4>Cupcakes</h4>
+        <p>Rich cake filled with seasonal centers like caramel, strawberry, or lemon curd — finished with buttercream, cream cheese, or toasted meringue.</p>
+        <span class="tag">Seasonal</span>
+      </div>
+      <div class="menu-item fade-in fade-in-delay-1">
+        <h4>Sweet & Savory Danish</h4>
+        <p>Made with the freshest seasonal ingredients in a tender, flaky pastry. A perfect blend of sweet and savory flavors.</p>
+        <span class="tag">Daily Fresh</span>
+      </div>
+      <div class="menu-item fade-in fade-in-delay-2">
+        <h4>Brownie</h4>
+        <p>This classic brownie owes its intense flavor and fudgy texture to the finest dark chocolate.</p>
+        <span class="tag">Indulgent</span>
+      </div>
+      <div class="menu-item fade-in fade-in-delay-3">
+        <h4>Doughnuts</h4>
+        <p>Fresh-baked doughnuts with seasonal glazes and toppings — a Sugar & Sage favorite.</p>
+        <span class="tag">Daily Fresh</span>
+      </div>
+    </div>
+
+    <!-- Cookies -->
+    <div class="menu-panel menu-grid" id="tab-cookies">
+      <div class="menu-item fade-in">
+        <h4>Classic Chocolate Chip</h4>
+        <p>Semi-sweet chocolate punctuated with Maldon sea salt. A perfectly balanced classic.</p>
+        <span class="tag">Bestseller</span>
+      </div>
+      <div class="menu-item fade-in fade-in-delay-1">
+        <h4>Triple Chocolate</h4>
+        <p>A decadent mix of cocoa, white, and milk chocolate for the ultimate chocolate lover.</p>
+        <span class="tag">Indulgent</span>
+      </div>
+      <div class="menu-item fade-in fade-in-delay-2">
+        <h4>Oatmeal</h4>
+        <p>A classic blend of brown sugar and oats, enhanced with seasonal selections like cranberry or butterscotch and chocolate chips.</p>
+        <span class="tag">Seasonal</span>
+      </div>
+    </div>
+
+    <!-- Savory & Breads -->
+    <div class="menu-panel menu-grid" id="tab-savory">
+      <div class="menu-item fade-in">
+        <h4>Soft Pretzels</h4>
+        <p>Unique twists on the classics — everything bagel, sour cream & onion, stuffed pizza pretzels, or loaded with cheddar and jalapeños.</p>
+        <span class="tag">Savory</span>
+      </div>
+      <div class="menu-item fade-in fade-in-delay-1">
+        <h4>Fresh Artisanal Baguettes</h4>
+        <p>Crisp, airy crust with a perfectly chewy interior. Traditional French baguettes crafted with care.</p>
+        <span class="tag">Made to Order</span>
+      </div>
+      <div class="menu-item fade-in fade-in-delay-2">
+        <h4>Challah</h4>
+        <p>Rich, braided texture with a tender crumb. A timeless classic for any occasion.</p>
+        <span class="tag">Made to Order</span>
+      </div>
+      <div class="menu-item fade-in fade-in-delay-3">
+        <h4>Sourdough</h4>
+        <p>Naturally leavened with a tangy flavor and beautiful crust. Slow-fermented for depth.</p>
+        <span class="tag">Made to Order</span>
+      </div>
+      <div class="menu-item fade-in">
+        <h4>Focaccia</h4>
+        <p>Herbed, soft goodness with olive oil and sea salt. A versatile artisanal bread.</p>
+        <span class="tag">Made to Order</span>
+      </div>
+      <div class="menu-item fade-in fade-in-delay-1">
+        <h4>Savory Danish</h4>
+        <p>Seasonal savory fillings in tender, flaky pastry — asparagus, mushroom, and more.</p>
+        <span class="tag">Seasonal</span>
+      </div>
+    </div>
+
+    <!-- Spring Drinks -->
+    <div class="menu-panel menu-grid" id="tab-drinks">
+      <div class="menu-item fade-in">
+        <h4>Honey Graham Latte</h4>
+        <p>Rich espresso with honey graham flavors, topped with honey cold foam.</p>
+        <span class="tag">Spring Special</span>
+      </div>
+      <div class="menu-item fade-in fade-in-delay-1">
+        <h4>Carrot Cake Latte</h4>
+        <p>Warm spices and sweet cream combine for a latte that tastes just like the beloved cake.</p>
+        <span class="tag">Spring Special</span>
+      </div>
+      <div class="menu-item fade-in fade-in-delay-2">
+        <h4>Brown Sugar Sage Latte</h4>
+        <p>Our signature latte — brown sugar sweetness with a subtle herbal sage finish.</p>
+        <span class="tag">Signature</span>
+      </div>
+      <div class="menu-item fade-in fade-in-delay-3">
+        <h4>Salted Caramel Latte</h4>
+        <p>Rich caramel with a pinch of sea salt, layered with smooth Noble Coyote espresso.</p>
+        <span class="tag">Popular</span>
+      </div>
+      <div class="menu-item fade-in">
+        <h4>Honey Vanilla Lavender Latte</h4>
+        <p>Floral lavender meets vanilla honey sweetness in a beautifully balanced latte.</p>
+        <span class="tag">Spring Special</span>
+      </div>
+      <div class="menu-item fade-in fade-in-delay-1">
+        <h4>White Chocolate Blueberry Cold Brew</h4>
+        <p>Smooth cold brew with white chocolate and bright blueberry — refreshingly sweet.</p>
+        <span class="tag">Iced</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Coffee -->
+<section class="coffee" id="coffee">
+  <div class="container">
+    <div class="coffee-content">
+      <span class="section-tag">Our Coffee Program</span>
+      <h2 class="section-title">Powered by<br><em>Noble Coyote Coffee</em></h2>
+      <p class="coffee-text">Sugar & Sage hosts a robust coffee program designed by and sourced through Dallas' own award-winning micro-roaster, Noble Coyote Coffee. Beans are intentionally sourced from suppliers who are honest and invest in their farmers.</p>
+      <div class="coffee-features">
+        <div class="coffee-feature">
+          <div class="coffee-feature-icon">☕</div>
+          <div>
+            <h4>Aremde Espresso Maker</h4>
+            <p>First café in Dallas with this innovative Australian-designed machine</p>
+          </div>
+        </div>
+        <div class="coffee-feature">
+          <div class="coffee-feature-icon">🌱</div>
+          <div>
+            <h4>Ethically Sourced</h4>
+            <p>Fair compensation and investment in farming communities worldwide</p>
+          </div>
+        </div>
+        <div class="coffee-feature">
+          <div class="coffee-feature-icon">🏆</div>
+          <div>
+            <h4>Award-Winning Roaster</h4>
+            <p>National-award winning Dallas-based Noble Coyote Coffee Roasters</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="coffee-image fade-in">
+      <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800&auto=format" alt="Specialty coffee being prepared">
+    </div>
+  </div>
+</section>
+
+<!-- Specialties -->
+<section class="specialties" id="specialties">
+  <div class="container">
+    <div class="specialties-header fade-in">
+      <span class="section-tag">What Makes Us Special</span>
+      <h2 class="section-title">Sugar & Sage <em>Signatures</em></h2>
+    </div>
+    <div class="specialties-grid">
+      <div class="specialty-card fade-in">
+        <img src="https://images.unsplash.com/photo-1550617931-e17a7b70dce2?w=800&auto=format" alt="Fresh croissants and pastries">
+        <div class="specialty-card-body">
+          <h3>Kouign Amann</h3>
+          <p>Our signature laminated pastry — rich, crisp, and caramelized. The crown jewel of French viennoiserie, baked fresh multiple times daily.</p>
+          <span class="specialty-card-tag">Signature Pastry</span>
+        </div>
+      </div>
+      <div class="specialty-card fade-in fade-in-delay-1">
+        <img src="https://images.unsplash.com/photo-1556711905-b3f402e1ff80?w=800&auto=format" alt="Specialty coffee drinks">
+        <div class="specialty-card-body">
+          <h3>Seasonal Lattes</h3>
+          <p>Honey Graham, Carrot Cake, Brown Sugar Sage, Honey Vanilla Lavender — creative lattes made with Noble Coyote coffee that change with the seasons.</p>
+          <span class="specialty-card-tag">Coffee Program</span>
+        </div>
+      </div>
+      <div class="specialty-card fade-in fade-in-delay-2">
+        <img src="https://images.unsplash.com/photo-1548848221-0c2e497ed557?w=800&auto=format" alt="Artisanal bread loaves">
+        <div class="specialty-card-body">
+          <h3>Artisanal Breads</h3>
+          <p>Baguettes, challah, sourdough, and focaccia — all made to order by our expert bakers. The perfect complement to your morning coffee.</p>
+          <span class="specialty-card-tag">Made to Order</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Events -->
+<section class="events" id="events">
+  <div class="container">
+    <div class="events-image fade-in">
+      <img src="https://images.unsplash.com/photo-1464305795204-6f5bbfc7fb81?w=800&auto=format" alt="Beautiful outdoor patio setting">
+    </div>
+    <div class="fade-in fade-in-delay-1">
+      <span class="section-tag">Private Events & Catering</span>
+      <h2 class="section-title">The Patio at<br><em>Sugar & Sage</em></h2>
+      <p class="about-text">Our beautiful outdoor patio is available for celebrations, meetings, and social gatherings. With a capacity of approximately 40 guests, it's a warm, welcoming oasis — available during business hours and after.</p>
+      <div class="events-features">
+        <div class="events-feature">
+          <div>
+            <h4>Private Celebrations</h4>
+            <p>Birthdays, showers, graduations, and special occasions on our beautiful patio</p>
+          </div>
+        </div>
+        <div class="events-feature">
+          <div>
+            <h4>Corporate Meetings</h4>
+            <p>Professional gatherings with world-class pastries and premium coffee service</p>
+          </div>
+        </div>
+        <div class="events-feature">
+          <div>
+            <h4>Catering Services</h4>
+            <p>Full catering menu available via ezCater — pastry platters, coffee service, and more</p>
+          </div>
+        </div>
+        <div class="events-feature">
+          <div>
+            <h4>Yoga & Social Events</h4>
+            <p>Evening social gatherings, wellness events, and community-driven programming</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Reviews -->
+<section class="reviews" id="reviews">
+  <div class="container">
+    <div class="reviews-header fade-in">
+      <span class="section-tag">What People Say</span>
+      <h2 class="section-title">Loved by <em>University Park</em></h2>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card fade-in">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Beautiful bright white interior, calm and relaxing. Plenty of drink and pastry options. The croissants are incredible and the coffee is top-notch."</p>
+        <div class="review-source">
+          <div class="review-avatar">Y</div>
+          <div class="review-info">
+            <h4>Yelp Reviewer</h4>
+            <p>Yelp — 4.2/5, 136 reviews</p>
+          </div>
+        </div>
+      </div>
+      <div class="review-card fade-in fade-in-delay-1">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"The pastries here are absolutely incredible. The kouign amann is the best I've had outside of France. Beautiful space, friendly staff, and the coffee is amazing."</p>
+        <div class="review-source">
+          <div class="review-avatar">G</div>
+          <div class="review-info">
+            <h4>Google Reviewer</h4>
+            <p>Google — 4.6/5, 408 reviews</p>
+          </div>
+        </div>
+      </div>
+      <div class="review-card fade-in fade-in-delay-2">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Lovely bakery with the most amazing pastries and coffee. The patio is gorgeous and the whole vibe is warm and welcoming. A true gem in University Park."</p>
+        <div class="review-source">
+          <div class="review-avatar">F</div>
+          <div class="review-info">
+            <h4>Facebook Reviewer</h4>
+            <p>Facebook — 5.0/5, 100% recommend</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Location -->
+<section class="location" id="location">
+  <div class="container">
+    <div class="location-info fade-in">
+      <span class="section-tag">Visit Us</span>
+      <h2 class="section-title">Hours & <em>Location</em></h2>
+      <h3>Store Hours</h3>
+      <table class="hours-table">
+        <tr><td>Monday</td><td>7:00 AM – 4:00 PM</td></tr>
+        <tr><td>Tuesday</td><td>7:00 AM – 4:00 PM</td></tr>
+        <tr id="today-row"><td>Wednesday</td><td>7:00 AM – 4:00 PM</td></tr>
+        <tr><td>Thursday</td><td>7:00 AM – 4:00 PM</td></tr>
+        <tr><td>Friday</td><td>7:00 AM – 4:00 PM</td></tr>
+        <tr><td>Saturday</td><td>7:00 AM – 4:00 PM</td></tr>
+        <tr><td>Sunday</td><td>7:00 AM – 4:00 PM</td></tr>
+      </table>
+      <p style="font-size:.82rem;color:var(--text-light);margin-bottom:24px;font-style:italic">Holiday Closures: Thanksgiving, Christmas Day, New Year's Day</p>
+      <div class="location-contact">
+        <div class="location-contact-item"><span>📍</span> 4314 Lovers Lane, Dallas, TX 75225</div>
+        <div class="location-contact-item"><span>📞</span> <a href="tel:4697596697" style="color:var(--teal)">469-759-6697</a></div>
+        <div class="location-contact-item"><span>✉️</span> <a href="mailto:info@sugarandsagebakery.com" style="color:var(--teal)">info@sugarandsagebakery.com</a></div>
+        <div class="location-contact-item"><span>📱</span> Order via App — App Store & Google Play</div>
+      </div>
+    </div>
+    <div class="location-map fade-in fade-in-delay-1">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3352.8!2d-96.794!3d32.851!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x864e9f1c2e5b4a57%3A0x0!2s4314+Lovers+Ln%2C+Dallas%2C+TX+75225!5e0!3m2!1sen!2sus!4v1" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta" id="cta">
+  <div class="container" style="position:relative;z-index:2">
+    <span class="section-tag fade-in">Ready to Visit?</span>
+    <h2 class="section-title fade-in" style="font-size:3rem">You Bake <em>Me Happy</em></h2>
+    <p class="cta-sub fade-in fade-in-delay-1">World-class pastries, award-winning coffee, and a beautiful patio — all in the heart of University Park. Order ahead with our app or stop by for a fresh-baked treat.</p>
+    <div class="hero-buttons fade-in fade-in-delay-2" style="justify-content:center">
+      <a href="tel:4697596697" class="btn btn-primary">Call to Order</a>
+      <a href="#location" class="btn btn-outline">Get Directions</a>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-brand">
+      <div class="nav-logo" style="margin-bottom:8px">
+        <div class="nav-logo-icon">S&S</div>
+        <div>
+          <span class="nav-logo-text" style="color:var(--white)">Sugar & Sage</span>
+          <span class="nav-logo-sub">Bakery + Coffee</span>
+        </div>
+      </div>
+      <p>A high-end patisserie and coffee bar in University Park, Dallas. Founded by mother-daughter duo Alison & Ashley Sage Weinstein. Kinda Sweet, Kinda Salty.</p>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/sugarandsagebakerydallas/" target="_blank" rel="noopener">IG</a>
+        <a href="https://www.facebook.com/sugarandsagebakerydallas" target="_blank" rel="noopener">FB</a>
+      </div>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="#about">Our Story</a></li>
+        <li><a href="#menu">Pastries</a></li>
+        <li><a href="#coffee">Coffee</a></li>
+        <li><a href="#specialties">Specialties</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#events">Private Events</a></li>
+        <li><a href="#events">Catering</a></li>
+        <li><a href="#events">The Patio</a></li>
+        <li><a href="#cta">Order Online</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="tel:4697596697">469-759-6697</a></li>
+        <li><a href="mailto:info@sugarandsagebakery.com">Email Us</a></li>
+        <li>4314 Lovers Lane</li>
+        <li>Dallas, TX 75225</li>
+      </ul>
+    </div>
+  </div>
+  <div class="container">
+    <div class="footer-bottom">
+      <span>© 2026 Sugar & Sage Bakery + Coffee. All rights reserved.</span>
+      <span>Open Daily 7 AM – 4 PM | University Park</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Intersection Observer for animations
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+// Tab switching
+document.querySelectorAll('.menu-tab').forEach(tab => {
+  tab.addEventListener('click', () => {
+    document.querySelectorAll('.menu-tab').forEach(t => t.classList.remove('active'));
+    document.querySelectorAll('.menu-panel').forEach(p => p.classList.remove('active'));
+    tab.classList.add('active');
+    const panel = document.getElementById('tab-' + tab.dataset.tab);
+    panel.classList.add('active');
+    // Re-observe items in the new panel for animation
+    panel.querySelectorAll('.fade-in').forEach(el => {
+      el.classList.remove('visible');
+      observer.observe(el);
+    });
+  });
+});
+
+// Highlight today's hours
+const days = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const today = days[new Date().getDay()];
+document.querySelectorAll('.hours-table tr').forEach(row => {
+  if (row.querySelector('td') && row.querySelector('td').textContent.trim() === today) {
+    row.classList.add('today');
+  }
+});
+
+// Smooth scroll for nav links
+document.querySelectorAll('a[href^="#"]').forEach(link => {
+  link.addEventListener('click', (e) => {
+    e.preventDefault();
+    const target = document.querySelector(link.getAttribute('href'));
+    if (target) {
+      const offset = 80;
+      const pos = target.getBoundingClientRect().top + window.pageYOffset - offset;
+      window.scrollTo({ top: pos, behavior: 'smooth' });
+    }
+  });
+});
+
+// Sticky nav shadow
+window.addEventListener('scroll', () => {
+  const nav = document.querySelector('.nav');
+  if (window.scrollY > 50) {
+    nav.style.boxShadow = '0 4px 20px rgba(26,92,81,.08)';
+  } else {
+    nav.style.boxShadow = 'none';
+  }
+});
+</script>
+
+</body>
+</html>
